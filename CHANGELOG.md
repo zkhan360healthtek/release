@@ -1,5 +1,7 @@
 # Changelog
 
+## [0.16.417](https://github.com/zkhan360healthtek/release/compare/v0.16.416...v0.16.417) (2026-12-05)
+
 ## [0.16.416](https://github.com/zkhan360healthtek/release/compare/v0.16.415...v0.16.416) (2026-12-04)
 
 ## [0.16.415](https://github.com/zkhan360healthtek/release/compare/v0.16.414...v0.16.415) (2026-12-03)
